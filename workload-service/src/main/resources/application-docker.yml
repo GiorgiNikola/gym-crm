@@ -2,6 +2,15 @@ workload:
   security:
     jwt-secret: ${WORKLOAD_JWT_SECRET}
 
+spring:
+  mongodb:
+    uri: ${MONGO_URI}
+  artemis:
+    mode: native
+    broker-url: ${ARTEMIS_URL}
+    user: ${ARTEMIS_USER}
+    password: ${ARTEMIS_PASSWORD}
+
 eureka:
   client:
     service-url:
